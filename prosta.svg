@@ -1,14 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="200mm" height="200mm" viewBox="0 0 200 200" version="1.1" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd">
-  <defs id="defs1">
-    <marker id="pulpo-arrow1" data-pulpo-arrow="true" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-  <path d="M 0 0 L 10 5 L 0 10 z" fill="context-stroke"/>
-</marker>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="200mm" height="200mm" viewBox="0 0 200 200" version="1.1" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd">
 
-  <sodipodi:namedview id="namedview-pulpo" inkscape:document-units="mm"/>
-  <path id="path1" d="M 99.999999,199.999998 C 99.999999,149.999998 99.999999,50 99.999999,0" style="fill:none;stroke:#f7b801;stroke-width:30;stroke-opacity:1;fill-opacity:0" sodipodi:nodetypes="cc" transform="translate(-7.6e-7,3.4e-7)"/>
-  <path id="path4" d="M 99.999999,199.999998 C 99.999999,149.999998 99.999999,50 99.999999,0" style="fill:none;stroke:#f18701;stroke-width:30;stroke-opacity:1;fill-opacity:0" sodipodi:nodetypes="cc" transform="translate(-40.00000327,3.4e-7)"/>
-  <path id="path5" d="M 99.999999,199.999998 C 99.999999,149.999998 99.999999,50 99.999999,0" style="fill:none;stroke:#f35b04;stroke-width:30;stroke-opacity:1;fill-opacity:0" sodipodi:nodetypes="cc" transform="translate(-80.00000227,3.4e-7)"/>
-  <path id="path2" d="M 99.999999,199.999998 C 99.999999,149.999998 99.999999,50 99.999999,0" style="fill:none;stroke:#7678ed;stroke-width:30;stroke-opacity:1;fill-opacity:0" sodipodi:nodetypes="cc" transform="translate(40.00000068,3.4e-7)"/>
-  <path id="path3" d="M 99.999999,199.999998 C 99.999999,149.999998 99.999999,50 99.999999,0" style="fill:none;stroke:#3d348b;stroke-width:30;stroke-opacity:1;fill-opacity:0" sodipodi:nodetypes="cc" transform="translate(80.00000319,3.4e-7)"/></svg>
+  <path id="path1" d="M 20 200 L 20 0" style="fill:none;stroke:#f35b04;stroke-width:30;stroke-opacity:1"/>
+  <path id="path2" d="M 60 200 L 60 0" style="fill:none;stroke:#F18701;stroke-width:30;stroke-opacity:1"/>
+  <path id="path3" d="M 100 200 L 100 0" style="fill:none;stroke:#F7B801;stroke-width:30;stroke-opacity:1"/>
+  <path id="path4" d="M 140 200 L 140 0" style="fill:none;stroke:#7678ED;stroke-width:30;stroke-opacity:1"/>
+  <path id="path5" d="M 180 200 L 180 0" style="fill:none;stroke:#3D348B;stroke-width:30;stroke-opacity:1"/>
+</svg>
