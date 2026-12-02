@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600mm" height="600mm" viewBox="0 0 600 600" version="1.1" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd">
+
+  <path id="path1" d="M 20 600 A 580 580 0 0 1 600 20" style="fill:none;stroke:#f35b04;stroke-width:30;stroke-opacity:1"/>
+  <path id="path2" d="M 60 600 A 540 540 0 0 1 600 60" style="fill:none;stroke:#F18701;stroke-width:30;stroke-opacity:1"/>
+  <path id="path3" d="M 100 600 A 500 500 0 0 1 600 100" style="fill:none;stroke:#F7B801;stroke-width:30;stroke-opacity:1"/>
+  <path id="path4" d="M 140 600 A 460 460 0 0 1 600 140" style="fill:none;stroke:#7678ED;stroke-width:30;stroke-opacity:1"/>
+  <path id="path5" d="M 180 600 A 420 420 0 0 1 600 180" style="fill:none;stroke:#3D348B;stroke-width:30;stroke-opacity:1"/>
+</svg>
